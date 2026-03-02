@@ -1,0 +1,15 @@
+..\output\oled.o: ..\Driver\OLED.c
+..\output\oled.o: ..\User\stm32f10x.h
+..\output\oled.o: ..\CMSIS\core_cm3.h
+..\output\oled.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\output\oled.o: ..\User\system_stm32f10x.h
+..\output\oled.o: ..\User\stm32f10x_conf.h
+..\output\oled.o: ..\Libraries\inc\stm32f10x_dbgmcu.h
+..\output\oled.o: ..\User\stm32f10x.h
+..\output\oled.o: ..\Libraries\inc\stm32f10x_flash.h
+..\output\oled.o: ..\Libraries\inc\stm32f10x_gpio.h
+..\output\oled.o: ..\Libraries\inc\stm32f10x_rcc.h
+..\output\oled.o: ..\Libraries\inc\stm32f10x_tim.h
+..\output\oled.o: ..\Libraries\inc\stm32f10x_usart.h
+..\output\oled.o: ..\Libraries\inc\misc.h
+..\output\oled.o: ..\Driver\OLED_Font.h
